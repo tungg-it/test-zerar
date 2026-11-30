@@ -12,6 +12,9 @@ body:
         code
         emoji
       }
+      countries {
+        capital
+      }
     }
   variables: |-
     {

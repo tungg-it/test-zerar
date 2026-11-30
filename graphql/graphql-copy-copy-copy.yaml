@@ -12,6 +12,9 @@ body:
         code
         emoji
       }
+      countries {
+        awsRegion
+      }
     }
   variables: |-
     {

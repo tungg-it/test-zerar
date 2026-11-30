@@ -6,15 +6,19 @@ url: https://countries.trevorblades.com/graphql
 body:
   type: graphql
   content: |
-    query Country($code: ID!) {
+    query Country($code: ID!, $filter: CountryFilterInput) {
       country(code: $code) {
         capital
         code
         emoji
       }
+      countries(filter: $filter) {
+        awsRegion
+      }
     }
   variables: |-
     {
-      "code": "VN"
+      "code": "VN",
+      "filter": {}
     }
 kind: graphql
