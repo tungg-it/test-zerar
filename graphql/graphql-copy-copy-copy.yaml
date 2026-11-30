@@ -1,0 +1,20 @@
+id: 23ced850-e33f-4068-8fb8-635d7758784b
+name: GraphQL (copy) (copy) (copy)
+order: 8.0
+method: POST
+url: https://countries.trevorblades.com/graphql
+body:
+  type: graphql
+  content: |
+    query Country($code: ID!) {
+      country(code: $code) {
+        capital
+        code
+        emoji
+      }
+    }
+  variables: |-
+    {
+      "code": "VN"
+    }
+kind: graphql
