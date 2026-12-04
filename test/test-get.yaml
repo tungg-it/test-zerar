@@ -1,0 +1,5 @@
+id: fa217c20a7a8548fc42674d050ddc302
+name: Test GET
+order: 1.0
+method: GET
+url: https://httpbin.org/get
