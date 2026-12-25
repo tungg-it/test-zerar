@@ -1,0 +1,8 @@
+id: 6322e948049867b6ca7c11771f13047b
+name: 02 Wrong path (expect cannot connect)
+order: 1.0
+method: GET
+url: https://admin.socket.io
+settings:
+  path: /wrong/
+kind: socketio

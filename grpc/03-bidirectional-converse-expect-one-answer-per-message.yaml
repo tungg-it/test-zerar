@@ -1,0 +1,15 @@
+id: cf390c22f7c611b0d24b7aac8c3b9e49
+name: 03 Bidirectional Converse (expect one answer per Message)
+order: 1.0
+method: GET
+url: grpcs://demo.connectrpc.com
+settings:
+  grpc_method: connectrpc.eliza.v1.ElizaService/Converse
+  messages:
+  - id: 4a638366-d4b1-41fc-b704-0840d00186b9
+    name: First
+    text: '{"sentence":"I feel fine"}'
+  - id: 8fbb37b4-2006-4be3-976f-1d862ac7a2c9
+    name: Second
+    text: '{"sentence":"Tell me more"}'
+kind: grpc

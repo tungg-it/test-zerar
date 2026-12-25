@@ -1,0 +1,6 @@
+id: 87f644f152764845275c8e9214b53171
+name: 04 Not a WebSocket address (expect cannot connect)
+order: 1.0
+method: GET
+url: wss://postman-echo.com/get
+kind: websocket

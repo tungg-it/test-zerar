@@ -1,0 +1,16 @@
+id: bb5d4b655e3d091a0c8bd1e37d341c83
+name: 01 Emit an event (expect "hello" from the server)
+order: 1.0
+method: GET
+url: https://ws.postman-echo.com/socketio
+settings:
+  messages:
+  - id: 36d079eb-adac-48a1-8290-5f06ab59354f
+    name: Greeting
+    event: message
+    args: '["Hello from Zenar"]'
+  - id: 39ec4c13-6dcf-4402-8000-6224af49dc89
+    name: Several arguments
+    event: message
+    args: '["room-1", {"id": 1}, true]'
+kind: socketio

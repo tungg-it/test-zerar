@@ -1,0 +1,14 @@
+id: 6455a3be741c9775299b18bd752e643c
+name: 02 Echo binary Hex and Base64 (expect the same bytes)
+order: 1.0
+method: GET
+url: wss://ws.postman-echo.com/raw
+settings:
+  messages:
+  - id: 9bd9cf56-619b-4160-83b6-d88e76ac4e8c
+    name: Hex
+    hex: 00 ff 10 5a
+  - id: 1197fdec-2701-40d6-972f-be6a4ce4613f
+    name: Base64
+    base64: WmVuYXI=
+kind: websocket

@@ -1,0 +1,12 @@
+id: d15496d6c6428755e70219633866f4e2
+name: 01 Unary Say (expect a sentence, status OK)
+order: 1.0
+method: GET
+url: grpcs://demo.connectrpc.com
+settings:
+  grpc_method: connectrpc.eliza.v1.ElizaService/Say
+  messages:
+  - id: bd159453-b043-4032-8f4a-155e3064381d
+    name: Hello
+    text: '{"sentence":"Hello from Zenar"}'
+kind: grpc

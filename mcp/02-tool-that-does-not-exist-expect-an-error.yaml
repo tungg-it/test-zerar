@@ -1,0 +1,18 @@
+id: d7f97dc95623075bdd5aef8d3beb36c7
+name: 02 Tool that does not exist (expect an error)
+order: 1.0
+method: GET
+url: https://mcp.deepwiki.com/mcp
+settings:
+  messages:
+  - id: c6f1f5fa-0429-400c-ac85-0d0e603ff623
+    name: Unknown tool
+    text: |-
+      {
+        "method": "tools/call",
+        "params": {
+          "name": "no_such_tool",
+          "arguments": {}
+        }
+      }
+kind: mcp

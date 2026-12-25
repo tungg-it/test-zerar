@@ -1,0 +1,11 @@
+id: fa167546336da3c21c29d7e492369dc8
+name: 03 Server speaks first (expect "Request served by")
+order: 1.0
+method: GET
+url: wss://echo.websocket.org
+settings:
+  messages:
+  - id: c3f96295-5f78-4ebb-80fa-a8bbef111e28
+    name: Hello
+    text: Hello from Zenar
+kind: websocket

@@ -1,0 +1,20 @@
+id: 48dd66ffc6d1d65e463e5695366f9f18
+name: 01 Server at a URL (expect the topics of a repo)
+order: 1.0
+method: GET
+url: https://mcp.deepwiki.com/mcp
+settings:
+  messages:
+  - id: 7318e5b0-cb91-4d4a-873c-106ff2e18743
+    name: Topics of facebook/react
+    text: |-
+      {
+        "method": "tools/call",
+        "params": {
+          "name": "read_wiki_structure",
+          "arguments": {
+            "repoName": "facebook/react"
+          }
+        }
+      }
+kind: mcp

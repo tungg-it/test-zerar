@@ -1,0 +1,8 @@
+id: d26be4faa5ce20dc025219a67699c457
+name: 04 No reflection (expect asked for .proto files)
+order: 1.0
+method: GET
+url: grpcs://grpc-test.sandbox.googleapis.com:443
+settings:
+  grpc_method: grpc.testing.TestService/EmptyCall
+kind: grpc

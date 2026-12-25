@@ -1,0 +1,12 @@
+id: a0d5baaa317ea2ff937a69ed6e6da385
+name: 02 Server streaming Introduce (expect several Messages)
+order: 1.0
+method: GET
+url: grpcs://demo.connectrpc.com
+settings:
+  grpc_method: connectrpc.eliza.v1.ElizaService/Introduce
+  messages:
+  - id: a768db40-390e-4f10-a40d-febfd051d323
+    name: My name
+    text: '{"name":"Zenar"}'
+kind: grpc

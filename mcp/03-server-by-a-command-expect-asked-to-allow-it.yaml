@@ -1,0 +1,24 @@
+id: 493507987519820e8062c06a793fe07f
+name: 03 Server by a command (expect asked to allow it)
+order: 1.0
+method: GET
+url: ''
+settings:
+  command: npx
+  args:
+  - -y
+  - '@modelcontextprotocol/server-everything@2.5.0'
+  messages:
+  - id: 1aa35ff5-b375-49c5-a3bc-696158ee084a
+    name: Echo
+    text: |-
+      {
+        "method": "tools/call",
+        "params": {
+          "name": "echo",
+          "arguments": {
+            "message": "Hello from Zenar"
+          }
+        }
+      }
+kind: mcp

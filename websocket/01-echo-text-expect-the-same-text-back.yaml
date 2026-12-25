@@ -1,0 +1,14 @@
+id: b1c9c55266a28373dba54ba7690f2740
+name: 01 Echo text (expect the same text back)
+order: 1.0
+method: GET
+url: wss://ws.postman-echo.com/raw
+settings:
+  messages:
+  - id: e9ca00ae-1b49-4d39-8b20-40381f2b5594
+    name: Hello
+    text: Hello from Zenar
+  - id: 1c8b4225-e80b-4f9e-a332-bdc90563c033
+    name: JSON
+    text: '{"type":"ping","id":1}'
+kind: websocket
